@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jessie Plane Shooter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-container">
+  <canvas id="game" width="800" height="600"></canvas>
+
+  <div id="main-menu">
+    <h1>🎯 Jessie Plane Shooter ✈️</h1>
+    <p>Survive the Phantom hordes!</p>
+    <button id="new-game-btn">✦ NEW GAME</button>
+    <button id="levels-btn">📋 LEVELS</button>
+  </div>
+
+  <div id="level-select" style="display:none">
+    <h1>📋 SELECT LEVEL <span style="font-size:16px;color:#888">(∞)</span></h1>
+    <div id="level-grid"></div>
+    <div id="page-nav">
+      <button class="page-btn" id="prev-page">◀</button>
+      <span id="page-info"></span>
+      <button class="page-btn" id="next-page">▶</button>
+    </div>
+    <button class="back-btn" id="back-menu-btn">← BACK</button>
+  </div>
+
+  <div id="level-complete" style="display:none">
+    <h1>🎉 LEVEL COMPLETE</h1>
+    <p id="complete-level-name"></p>
+    <p id="complete-score">⭐ 0</p>
+    <button id="next-level-btn">▶ NEXT LEVEL</button>
+    <button id="complete-levels-btn">📋 LEVELS</button>
+    <button class="back-btn" id="complete-menu-btn">← MENU</button>
+  </div>
+
+  <div id="game-over" style="display:none">
+    <h1 id="result-title">💥 GAME OVER</h1>
+    <p id="final-score">Score: 0</p>
+    <p id="final-level"></p>
+    <button id="restart-btn">PLAY AGAIN</button>
+    <button class="back-btn" id="menu-btn">← MENU</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
